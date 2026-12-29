@@ -34,7 +34,8 @@ portfolio/
     ├── 01_Project_Proposal.pdf
     ├── 02_Requirements_Document.pdf
     ├── 03_Design_Plan.pdf
-    └── 04_Testing_Report_and_Reflection.pdf
+    ├── 04_Testing_Report_and_Reflection.pdf
+    └── 05_Final_Presentation.pptx
 ```
 
 ## How to Run Locally
