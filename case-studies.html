@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Case Studies | Faris Ali Khan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="main-nav" aria-label="Primary navigation">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand-name">Faris Ali Khan</a>
+            <button type="button" id="menu-btn" class="btn btn-quiet menu-toggle" aria-expanded="false" aria-controls="nav-links" onclick="controller.toggleMenu()">Menu</button>
+            <div id="nav-links" class="nav-links">
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#pathway" class="nav-link">Pathway</a>
+                <a href="index.html#skills" class="nav-link">Skills</a>
+                <a href="index.html#projects" class="nav-link">Projects</a>
+                <a href="case-studies.html" class="nav-link active-nav">Case Studies</a>
+                <a href="index.html#roadmap" class="nav-link">Roadmap</a>
+                <a href="index.html#journal" class="nav-link">Journal</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+                <button type="button" id="theme-btn" class="btn btn-quiet nav-toggle" onclick="controller.toggleTheme()">Dark mode</button>
+            </div>
+        </div>
+    </nav>
+
+    <header id="site-header">
+        <div class="container">
+            <p class="greeting-line">Project Evidence &amp; Breakdown</p>
+            <h1 class="hero-title">Project Case Studies</h1>
+            <p class="hero-subtitle">Detailed walkthroughs of three real web projects I contributed to at Ertiqah, covering problem statements, approach, testing, and limitations.</p>
+            <div class="header-actions">
+                <a href="#ligo-social" class="btn btn-primary">1. LiGo Social</a>
+                <a href="#ligo-site" class="btn btn-secondary">2. LiGo AI Website</a>
+                <a href="#contextli" class="btn btn-secondary">3. Contextli Platform</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <article id="ligo-social" class="page-section entry-box case-study">
+            <h2>Case Study 1: LiGo Social Web Application</h2>
+            <p class="date-label">Role: Frontend Contributor &amp; QA Specialist (Ertiqah) &bull; Status: Live Product</p>
+            <img src="assets/ligo-social.webp" alt="LiGo Social web application interface screenshot" class="case-img">
+
+            <ol class="case-list">
+                <li><strong>Project Overview:</strong> LiGo Social is a SaaS web application built to help professionals draft, schedule, and analyze LinkedIn content from one workspace.</li>
+                <li><strong>Problem Statement:</strong> Busy founders and marketers struggle to stay consistent on LinkedIn while juggling separate tools for drafting, scheduling, and checking post metrics.</li>
+                <li><strong>Intended Users &amp; Use Case:</strong> Solo founders, agency managers, and B2B professionals who publish weekly content and want a faster workflow.</li>
+                <li><strong>Objectives &amp; Scope:</strong> Support responsive dashboard views, verify post scheduling flows, catch UI regressions before deployment, and keep onboarding clear.</li>
+                <li><strong>Technologies &amp; Tools:</strong> React.js, TypeScript, HTML5, CSS3, Node.js ecosystem, Git/GitHub, and Chrome DevTools.</li>
+                <li><strong>Design &amp; Implementation Approach:</strong> Worked alongside the product team to refine component layouts, test edge cases across form inputs, and document UI fixes in clean pull requests.</li>
+                <li><strong>Important Features &amp; Outputs:</strong> Content scheduling queue, post editing workspace, analytics views, and browser extension companion workflows.</li>
+                <li><strong>Visual Evidence:</strong> Interface screenshot shown above from the live LiGo Social product suite.</li>
+                <li><strong>Challenges &amp; Solutions:</strong> Complex multi-step forms occasionally broke layout alignment on smaller screens. I reproduced the exact viewport widths in DevTools, logged steps clearly, and verified CSS spacing fixes.</li>
+                <li><strong>Testing &amp; Evaluation:</strong> Executed manual smoke and regression test checklists across Chrome and Edge before every major release.</li>
+                <li><strong>Results &amp; Known Limitations:</strong> Reduced repeat UI regressions in production releases. Limitation: my contribution focused on frontend UI and QA rather than core backend database architecture.</li>
+                <li><strong>Lessons Learned &amp; Future Improvements:</strong> Manual checklists catch bugs well but take time; automating core login and scheduling flows with Playwright is my next target.</li>
+                <li><strong>Supporting Links:</strong> <a href="https://ligo.ertiqah.com" target="_blank" rel="noopener noreferrer">Live LiGo Product Site</a> &bull; <a href="https://github.com/Faris-ertiqah" target="_blank" rel="noopener noreferrer">GitHub Profile</a> (commercial source code is private to Ertiqah).</li>
+            </ol>
+        </article>
+
+        <article id="ligo-site" class="page-section entry-box case-study">
+            <h2>Case Study 2: LiGo AI Product Website</h2>
+            <p class="date-label">Role: Technical Growth &amp; Web Developer (Ertiqah) &bull; Status: Live Production</p>
+            <img src="assets/ligo-site.webp" alt="LiGo AI marketing website screenshot" class="case-img">
+
+            <ol class="case-list">
+                <li><strong>Project Overview:</strong> The public-facing marketing and landing website for LiGo AI, designed to explain product features clearly and guide visitors to sign up.</li>
+                <li><strong>Problem Statement:</strong> New visitors bounced when product benefits, pricing, and use cases were hard to scan or loaded slowly on mobile connections.</li>
+                <li><strong>Intended Users &amp; Use Case:</strong> Prospective SaaS customers discovering LiGo via organic search or social links.</li>
+                <li><strong>Objectives &amp; Scope:</strong> Improve page structure, heading hierarchy, metadata, page speed, and search crawlability across key landing pages.</li>
+                <li><strong>Technologies &amp; Tools:</strong> HTML5, CSS3, JavaScript, Technical SEO auditing, Google Search Console, and Lighthouse.</li>
+                <li><strong>Design &amp; Implementation Approach:</strong> Audited existing pages for broken links, missing alt attributes, heading hierarchy gaps, and oversized media assets, then applied structured fixes.</li>
+                <li><strong>Important Features &amp; Outputs:</strong> Clean semantic landing pages, optimized WebP imagery, structured metadata, and fast-loading conversion sections.</li>
+                <li><strong>Visual Evidence:</strong> Live site screenshot displayed above.</li>
+                <li><strong>Challenges &amp; Solutions:</strong> Heavy hero media slowed mobile paint times. Compressing images to WebP and trimming unused assets noticeably improved perceived load speed.</li>
+                <li><strong>Testing &amp; Evaluation:</strong> Tested mobile and desktop layouts in Chrome DevTools, checked broken links, and verified search metadata rendering.</li>
+                <li><strong>Results &amp; Known Limitations:</strong> Cleaner crawl structure and faster mobile load experience. Limitation: ongoing SEO ranking growth also depends on external content publishing outside code changes.</li>
+                <li><strong>Lessons Learned &amp; Future Improvements:</strong> Semantic HTML directly improves both accessibility and search indexing; I would add automated Lighthouse checks to every deploy.</li>
+                <li><strong>Supporting Links:</strong> <a href="https://ligo.ertiqah.com" target="_blank" rel="noopener noreferrer">Live LiGo Website</a> &bull; <a href="index.html#projects">Back to Project Gallery</a>.</li>
+            </ol>
+        </article>
+
+        <article id="contextli" class="page-section entry-box case-study">
+            <h2>Case Study 3: Contextli Web Platform</h2>
+            <p class="date-label">Role: Frontend &amp; QA Contributor (Ertiqah) &bull; Status: Live Product</p>
+            <img src="assets/contextli-site.webp" alt="Contextli web platform screenshot" class="case-img">
+
+            <ol class="case-list">
+                <li><strong>Project Overview:</strong> Contextli is a web product focused on structured communication and context-driven content workflows.</li>
+                <li><strong>Problem Statement:</strong> Users needed a clear, uncluttered web interface to understand the product value and navigate onboarding steps without friction.</li>
+                <li><strong>Intended Users &amp; Use Case:</strong> Professionals and small teams evaluating Contextli on desktop and mobile browsers.</li>
+                <li><strong>Objectives &amp; Scope:</strong> Verify responsive layouts, polish visual consistency across sections, and ensure interactive links and flows behaved reliably.</li>
+                <li><strong>Technologies &amp; Tools:</strong> HTML5, CSS3, JavaScript, Responsive testing, Manual QA bug tracking.</li>
+                <li><strong>Design &amp; Implementation Approach:</strong> Reviewed pages section by section against desktop and mobile breakpoints, documenting visual glitches and verifying fixes with the dev team.</li>
+                <li><strong>Important Features &amp; Outputs:</strong> Clean product presentation, responsive sections, clear calls to action, and consistent typography.</li>
+                <li><strong>Visual Evidence:</strong> Platform screenshot shown above.</li>
+                <li><strong>Challenges &amp; Solutions:</strong> Inconsistent spacing and wrapping on tablet widths (around 768px) caused awkward gaps. Systematic breakpoint testing caught and resolved those edge cases.</li>
+                <li><strong>Testing &amp; Evaluation:</strong> Checked navigation, image loading, contrast readability, and viewport behavior across desktop, tablet, and phone sizes.</li>
+                <li><strong>Results &amp; Known Limitations:</strong> Delivered a smoother cross-device browsing experience. Limitation: private repository access restricts public source code sharing.</li>
+                <li><strong>Lessons Learned &amp; Future Improvements:</strong> Testing at tablet widths (768px) is just as important as 360px mobile and 1280px desktop.</li>
+                <li><strong>Supporting Links:</strong> <a href="https://github.com/Faris-ertiqah" target="_blank" rel="noopener noreferrer">GitHub Profile</a> &bull; <a href="index.html#projects">Back to Project Gallery</a>.</li>
+            </ol>
+        </article>
+    </main>
+
+    <footer id="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Faris Ali Khan &bull; BS Computer Science, UMT Lahore</p>
+            <p class="footer-links">
+                <a href="index.html">Home</a> &bull;
+                <a href="index.html#projects">Projects</a> &bull;
+                <a href="#site-header">Back to top &uarr;</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

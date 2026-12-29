@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faris Ali Khan | Full-Stack Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="main-nav" aria-label="Primary navigation">
+        <div class="container nav-inner">
+            <a href="#site-header" class="brand-name">Faris Ali Khan</a>
+            <button type="button" id="menu-btn" class="btn btn-quiet menu-toggle" aria-expanded="false" aria-controls="nav-links" onclick="controller.toggleMenu()">Menu</button>
+            <div id="nav-links" class="nav-links">
+                <a href="#about" class="nav-link active-nav">About</a>
+                <a href="#pathway" class="nav-link">Pathway</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="case-studies.html" class="nav-link">Case Studies</a>
+                <a href="#roadmap" class="nav-link">Roadmap</a>
+                <a href="#journal" class="nav-link">Journal</a>
+                <a href="#resume" class="nav-link">Resume</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button type="button" id="theme-btn" class="btn btn-quiet nav-toggle" onclick="controller.toggleTheme()">Dark mode</button>
+            </div>
+        </div>
+    </nav>
+
+    <header id="site-header">
+        <div class="container">
+            <p id="greeting-text" class="greeting-line">Welcome</p>
+            <h1 class="hero-title">Faris Ali Khan</h1>
+            <p class="hero-role">Aspiring Full-Stack Developer</p>
+            <p class="hero-subtitle">BS Computer Science student at UMT, Lahore. I build web interfaces, test production releases, and work toward full-stack engineering roles.</p>
+            <p class="hero-preview"><strong>Core stack:</strong> HTML5, CSS3, JavaScript, React.js, Node.js, SQL, and Manual QA Testing.</p>
+            <div class="header-actions">
+                <a href="#projects" class="btn btn-primary" title="Jump to project gallery">View My Projects</a>
+                <a href="#contact" class="btn btn-secondary" title="Jump to contact form">Contact Me</a>
+                <a href="assets/FarisShortCV.pdf" download="Faris_Ali_Khan_CV.pdf" class="btn btn-secondary" title="Download PDF resume">Download Resume (PDF)</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="about" class="page-section">
+            <h2>About Me</h2>
+            <div class="two-col-row">
+                <figure class="profile-box">
+                    <img src="assets/profile.jpg" alt="Portrait of Faris Ali Khan" width="220" height="275" class="profile-img">
+                    <figcaption>Faris Ali Khan, Lahore</figcaption>
+                </figure>
+                <div class="bio-box">
+                    <p>I am <strong>Faris Ali Khan</strong>, an undergraduate Computer Science student at the <em>University of Management and Technology (UMT)</em> in Lahore, expected to graduate in 2027.</p>
+                    <p>My interest sits where frontend interfaces meet reliable backend logic. Working remotely with <strong>Ertiqah</strong> (Aug 2024 to Present) and previously with <strong>MindOwls</strong> (Jan 2023 to Oct 2025) gave me practical exposure to shipping <mark>web apps, product websites, and QA release checks</mark>.</p>
+                    <p><strong>Strengths &amp; values:</strong> I catch UI and workflow bugs early through structured manual testing (used daily on LiGo releases), write clear bug reports, and value accessibility, honest communication, and steady learning over shortcuts. I am still early in my backend career, so I focus on building real small systems rather than claiming senior experience.</p>
+                    <aside class="quick-facts">
+                        <h3>Quick Details</h3>
+                        <dl>
+                            <dt>Career Pathway</dt>
+                            <dd>Full-Stack Developer</dd>
+                            <dt>Location</dt>
+                            <dd>Lahore, Pakistan</dd>
+                            <dt>Education</dt>
+                            <dd>BS Computer Science, UMT (<time datetime="2027">Expected 2027</time>)</dd>
+                            <dt>Email</dt>
+                            <dd><a href="mailto:farisalikhanofficial@gmail.com">farisalikhanofficial@gmail.com</a></dd>
+                        </dl>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="pathway" class="page-section">
+            <h2>Career Pathway: Full-Stack Developer</h2>
+            <div class="entry-box">
+                <p><strong>What the role means to me:</strong> A Full-Stack Developer builds both the user-facing side of a web application (HTML, CSS, JavaScript, React) and the server-side logic that stores, validates, and returns data (APIs, databases, authentication).</p>
+                <p><strong>Why I chose this pathway:</strong> While working on product interfaces and QA at Ertiqah, I noticed that the best fixes require understanding both the browser UI and the backend data flow. I want to own features end-to-end instead of stopping at the screen.</p>
+                <div class="two-col-row">
+                    <div class="half-box">
+                        <h3>Typical Responsibilities</h3>
+                        <ul>
+                            <li>Building responsive, accessible user interfaces.</li>
+                            <li>Designing REST APIs and database schemas.</li>
+                            <li>Writing input validation, error handling, and tests.</li>
+                            <li>Debugging deployment, speed, and browser issues.</li>
+                        </ul>
+                    </div>
+                    <div class="half-box">
+                        <h3>Target Roles &amp; Industries</h3>
+                        <ul>
+                            <li><strong>Target entry role:</strong> Junior Full-Stack Developer or Software Engineering Intern.</li>
+                            <li><strong>Preferred problems:</strong> SaaS web products, developer tools, and workflow automation apps.</li>
+                            <li><strong>Core foundations:</strong> Web standards, HTTP, SQL, Git, and automated testing.</li>
+                        </ul>
+                    </div>
+                </div>
+                <table>
+                    <caption>Current Abilities vs. Target Full-Stack Capabilities</caption>
+                    <thead>
+                        <tr>
+                            <th>Capability Area</th>
+                            <th>Where I Am Now</th>
+                            <th>Target Entry-Level Standard</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Frontend UI &amp; JS</td>
+                            <td>Applied independently in React, HTML5, CSS3, and JS projects.</td>
+                            <td>Clean component architecture, state management, and WCAG AA accessibility.</td>
+                        </tr>
+                        <tr>
+                            <td>Backend APIs &amp; Databases</td>
+                            <td>Practiced Node.js, PHP, and SQL in coursework and small demos.</td>
+                            <td>Build authenticated CRUD REST APIs with PostgreSQL/MongoDB and server validation.</td>
+                        </tr>
+                        <tr>
+                            <td>Testing &amp; Deployment</td>
+                            <td>Strong manual QA testing and basic static deployment.</td>
+                            <td>Write automated unit/integration tests and use CI/CD pipelines.</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="small-note">External career references consulted: <a href="https://roadmap.sh/full-stack" target="_blank" rel="noopener noreferrer">roadmap.sh Full-Stack Guide</a> and <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development" target="_blank" rel="noopener noreferrer">MDN Web Docs Learning Area</a>.</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="skills" class="page-section">
+            <h2>Skills and Competencies</h2>
+            <table>
+                <caption>Categorized Skills, Honest Proficiency, and Project Evidence</caption>
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Skill</th>
+                        <th>Honest Proficiency</th>
+                        <th>Supporting Evidence</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Frontend</td>
+                        <td>HTML5, CSS3, Responsive Layout</td>
+                        <td>Applied independently in a project</td>
+                        <td><a href="case-studies.html#ligo-site">LiGo AI Website</a>, <a href="case-studies.html#contextli">Contextli Platform</a></td>
+                    </tr>
+                    <tr>
+                        <td>Frontend</td>
+                        <td>JavaScript (ES6), TypeScript, React.js</td>
+                        <td>Applied independently in a project</td>
+                        <td><a href="case-studies.html#ligo-social">LiGo Social Web App</a></td>
+                    </tr>
+                    <tr>
+                        <td>Backend &amp; Data</td>
+                        <td>Node.js, PHP, SQL, Python, C++</td>
+                        <td>Practiced in coursework</td>
+                        <td>UMT Database &amp; Programming labs</td>
+                    </tr>
+                    <tr>
+                        <td>QA &amp; Growth</td>
+                        <td>Manual QA, Bug Reporting, Technical SEO, Git</td>
+                        <td>Applied independently in a project</td>
+                        <td><a href="case-studies.html#ligo-social">LiGo Social</a>, <a href="case-studies.html#ligo-site">LiGo AI Website</a></td>
+                    </tr>
+                    <tr>
+                        <td>Professional</td>
+                        <td>Remote Collaboration, Documentation, Delivery Tracking</td>
+                        <td>Applied independently in a project</td>
+                        <td>Ertiqah &amp; MindOwls team workflows</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4">Proficiency scale: Foundational understanding &bull; Practiced in coursework &bull; Applied independently in a project.</td>
+                    </tr>
+                </tfoot>
+            </table>
+
+            <div class="two-col-row">
+                <div class="half-box entry-box">
+                    <h3>Currently Learning</h3>
+                    <ul>
+                        <li>Express.js REST API design and middleware patterns.</li>
+                        <li>Relational database modeling with PostgreSQL.</li>
+                        <li>Automated end-to-end testing with Playwright.</li>
+                    </ul>
+                </div>
+                <div class="half-box entry-box">
+                    <h3>Priority Skill Gaps</h3>
+                    <ul>
+                        <li><strong>Authentication &amp; Security:</strong> JWT sessions, password hashing, and server-side validation.</li>
+                        <li><strong>Automated Testing:</strong> Moving from manual QA checklists to automated test suites.</li>
+                        <li><strong>Cloud Deployment:</strong> Docker basics and CI/CD deployment workflows.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="education" class="page-section">
+            <h2>Education, Experience &amp; Achievements</h2>
+            <div class="entry-box">
+                <h3>BS Computer Science &mdash; University of Management and Technology (UMT), Lahore</h3>
+                <p class="date-label"><time datetime="2023">2023</time> to <time datetime="2027">Expected 2027</time> &bull; In Progress</p>
+                <p><strong>Relevant coursework connected to Full-Stack Development:</strong></p>
+                <ul>
+                    <li><strong>Web Technologies (IT301):</strong> Semantic HTML5, CSS3 Box Model, DOM scripting, async JS, and MVC architecture.</li>
+                    <li><strong>Data Structures &amp; Algorithms:</strong> Writing efficient lookup, filtering, and state logic.</li>
+                    <li><strong>Database Systems:</strong> Relational schema design, normalization, and SQL queries.</li>
+                    <li><strong>Software Engineering:</strong> Requirements gathering, testing plans, and maintainable code structure.</li>
+                </ul>
+            </div>
+
+            <div class="two-col-row">
+                <article class="half-box entry-box">
+                    <img src="assets/ertiqah-logo.png" alt="Ertiqah logo" width="40" height="40" class="company-logo">
+                    <div class="company-info">
+                        <h3>Ertiqah (Remote)</h3>
+                        <p class="date-label">Technical Growth, Frontend &amp; QA &bull; <time datetime="2024-08">Aug 2024</time> to Present</p>
+                    </div>
+                    <ul>
+                        <li>Tested and supported releases for LiGo Social, LiGo AI, and Contextli.</li>
+                        <li>Logged reproducible bug reports and fixed technical SEO and UI issues.</li>
+                    </ul>
+                </article>
+                <article class="half-box entry-box">
+                    <img src="assets/mindowls-logo.png" alt="MindOwls logo" width="40" height="40" class="company-logo">
+                    <div class="company-info">
+                        <h3>MindOwls (Remote)</h3>
+                        <p class="date-label">Social Media Manager &amp; Project Lead &bull; <time datetime="2023-01">Jan 2023</time> to <time datetime="2025-10">Oct 2025</time></p>
+                    </div>
+                    <ul>
+                        <li>Coordinated client campaigns, designers, and landing page updates.</li>
+                        <li>Outcome: Learned clear client scoping and deadline management.</li>
+                    </ul>
+                </article>
+            </div>
+
+            <div class="entry-box">
+                <h3>Training &amp; Certifications</h3>
+                <dl>
+                    <dt>Google Digital Marketing &amp; E-commerce (<time datetime="2023">2023</time>)</dt>
+                    <dd>Learning outcome: Analytics tracking, search indexing fundamentals, and conversion funnels.</dd>
+                    <dt>WordPress Development &mdash; DigiSkills (<time datetime="2023">2023</time>)</dt>
+                    <dd>Learning outcome: Website publishing, theme customization, and basic site maintenance.</dd>
+                    <dt>Freelancing &mdash; DigiSkills (<time datetime="2022">2022</time>)</dt>
+                    <dd>Learning outcome: Writing clear project proposals, scopes, and client communication.</dd>
+                </dl>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="projects" class="page-section">
+            <h2>Project Gallery</h2>
+            <p>Filter projects by category or open any full 13-point case study to see problem statements, architecture, challenges, and testing results.</p>
+            <div class="filter-bar" role="group" aria-label="Filter projects by category">
+                <button type="button" class="btn filter-btn active-filter" onclick="controller.filterProjects('all', this)">All</button>
+                <button type="button" class="btn filter-btn" onclick="controller.filterProjects('web', this)">Web Apps</button>
+                <button type="button" class="btn filter-btn" onclick="controller.filterProjects('growth', this)">Growth &amp; SEO</button>
+                <button type="button" class="btn filter-btn" onclick="controller.filterProjects('backend', this)">Backend APIs (Planned)</button>
+                <button type="button" class="btn btn-quiet" onclick="controller.resetFilter()">Reset filter</button>
+            </div>
+            <p id="project-count" class="small-note"></p>
+            <div id="projects-container"></div>
+
+            <div class="entry-box video-box">
+                <h3>Work Reel Preview</h3>
+                <p>Short highlight clip from recent web interfaces and product campaigns.</p>
+                <video controls width="100%" class="demo-video">
+                    <source src="assets/project-reel.mp4" type="video/mp4">
+                    Your browser does not support HTML video.
+                </video>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="roadmap" class="page-section">
+            <h2>Career Roadmap (2026 to 2027)</h2>
+            <p><strong>Current position:</strong> Strong in frontend interfaces, manual QA, and technical SEO; closing backend API, database, and automated testing gaps over the next 10 months.</p>
+            <table>
+                <caption>6 to 12 Month Full-Stack Development Plan</caption>
+                <thead>
+                    <tr>
+                        <th>Stage &amp; Timeline</th>
+                        <th>Measurable Milestone</th>
+                        <th>Resources</th>
+                        <th>Practical Output &amp; Criteria</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Stage 1: Foundations</strong><br>Completed (2025)</td>
+                        <td>Master semantic HTML5, CSS3 responsive layout, and vanilla ES6 DOM scripting.</td>
+                        <td>UMT IT301 Slides, MDN Web Docs</td>
+                        <td>Responsive career portfolio with zero horizontal overflow at 360px, 768px, 1280px.</td>
+                        <td><span class="status-pill pill-done">Completed</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Stage 2: Applied Backend</strong><br>Jan to Mar 2027</td>
+                        <td>Build a Node.js + Express REST API with PostgreSQL and JWT login.</td>
+                        <td>Node.js Docs, PostgreSQL Tutorial, roadmap.sh</td>
+                        <td>Deployed Task Tracker API with Postman test collection passing 100% of CRUD routes.</td>
+                        <td><span class="status-pill pill-progress">In Progress</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Stage 3: Full-Stack &amp; QA</strong><br>Apr to Jun 2027</td>
+                        <td>Connect React frontend to custom backend and add automated Playwright tests.</td>
+                        <td>React Docs, Playwright Docs</td>
+                        <td>One complete full-stack app with 10+ automated end-to-end tests running on GitHub Actions.</td>
+                        <td><span class="status-pill pill-planned">Planned</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Stage 4: Internship Prep</strong><br>Jul to Sep 2027</td>
+                        <td>Solve 75 core DSA problems, polish case studies, and apply to 30+ internships.</td>
+                        <td>NeetCode 75, GitHub Portfolio</td>
+                        <td>Updated resume, 4 documented GitHub repos, and weekly mock technical interviews.</td>
+                        <td><span class="status-pill pill-planned">Planned</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="journal" class="page-section">
+            <h2>Learning Journal</h2>
+            <p>Original entries documenting technical problems I ran into, how I investigated them, and what I would improve next.</p>
+
+            <article class="entry-box">
+                <h3>1. Why ES Modules Failed When Opening index.html Locally</h3>
+                <p class="date-label"><time datetime="2026-12-20">Dec 20, 2026</time> &bull; Topic: JavaScript Modules &amp; Browser Security (CORS)</p>
+                <p><strong>What I learned:</strong> Splitting JavaScript into <code>import</code> and <code>export</code> modules works cleanly on a web server, but Chrome and Edge block local <code>file://</code> module imports due to CORS policy.</p>
+                <p><strong>Challenge &amp; resolution:</strong> My scripts did not execute when double-clicking <code>index.html</code>. I inspected the browser console error, realized it was a local protocol restriction, and structured a single <code>script.js</code> cleanly using the MVC pattern (<code>model</code>, <code>view</code>, <code>controller</code>) so it runs both locally and online.</p>
+                <p><strong>What I would improve:</strong> For larger React or Node apps, I will always use a proper local dev server and document the setup command in <code>README.md</code>.</p>
+            </article>
+
+            <article class="entry-box">
+                <h3>2. Fixing Horizontal Overflow on 360px Mobile Screens</h3>
+                <p class="date-label"><time datetime="2026-12-24">Dec 24, 2026</time> &bull; Topic: Responsive CSS &amp; Box Model</p>
+                <p><strong>What I learned:</strong> Fixed side-by-side <code>inline-block</code> columns and wide tables cause unwanted horizontal scrollbars on narrow phones unless media queries stack them vertically.</p>
+                <p><strong>Challenge &amp; resolution:</strong> At 360px width, my two-column About box and project cards squeezed text awkwardly. I added a <code>@media (max-width: 768px)</code> breakpoint that sets columns to <code>width: 100%</code>, collapses the navigation into a toggleable mobile menu, and wraps tables cleanly.</p>
+                <p><strong>What I would improve:</strong> Next time I will design mobile-first (starting CSS at 360px and expanding upward) instead of fixing desktop rules afterward.</p>
+            </article>
+
+            <article class="entry-box">
+                <h3>3. Writing Honest Field-Level Form Validation</h3>
+                <p class="date-label"><time datetime="2026-12-28">Dec 28, 2026</time> &bull; Topic: JavaScript Validation &amp; UX Integrity</p>
+                <p><strong>What I learned:</strong> Showing a fake "Message sent!" alert on a frontend-only form misleads visitors, and showing one generic error at the bottom makes users hunt for what they missed.</p>
+                <p><strong>Challenge &amp; resolution:</strong> I refactored my contact form handler to validate Name, Email, Subject, and Message individually, print inline error messages right beneath each invalid input while keeping the user's typed text intact, and clearly label the form as a demonstration with a direct email fallback.</p>
+                <p><strong>What I would improve:</strong> Once I complete Stage 2 of my roadmap, I want to connect this form to a real Express.js endpoint with server-side sanitization.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="resume" class="page-section">
+            <h2>Resume and Professional Profiles</h2>
+            <div class="entry-box">
+                <h3>Resume Summary</h3>
+                <ul>
+                    <li><strong>Education:</strong> BS Computer Science, UMT Lahore (Expected 2027).</li>
+                    <li><strong>Experience:</strong> Technical Growth Associate, Frontend &amp; QA at Ertiqah (2024 to Present); Project Lead at MindOwls (2023 to 2025).</li>
+                    <li><strong>Core Skills:</strong> HTML5, CSS3, JavaScript, TypeScript, React.js, Node.js, SQL, Manual QA, Technical SEO, Git.</li>
+                </ul>
+                <p>
+                    <a href="assets/FarisShortCV.pdf" download="Faris_Ali_Khan_CV.pdf" class="btn btn-primary" title="Download PDF resume">Download Resume (PDF)</a>
+                    <a href="https://linkedin.com/in/faris-ali-khan" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" title="Open Faris Ali Khan LinkedIn profile">LinkedIn Profile</a>
+                    <a href="https://github.com/Faris-ertiqah" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" title="Open Faris Ali Khan GitHub profile">GitHub Profile</a>
+                </p>
+            </div>
+            <iframe src="assets/FarisShortCV.pdf" width="100%" height="420" title="Faris Ali Khan Resume PDF Preview" class="resume-frame"></iframe>
+        </section>
+
+        <hr>
+
+        <section id="contact" class="page-section">
+            <h2>Contact</h2>
+            <div class="notice-box">
+                <strong>Note (Demonstration Form):</strong> This portfolio is a static frontend site with no connected mail server. Submitting this form validates your input and shows a local demo confirmation, but does <strong>not</strong> transmit data over the internet. To reach me directly, email <a href="mailto:farisalikhanofficial@gmail.com">farisalikhanofficial@gmail.com</a>.
+            </div>
+
+            <form id="contact-form" class="entry-box" action="#" method="POST" novalidate onsubmit="return controller.handleSubmit(event)">
+                <div class="form-group">
+                    <label for="sender-name">Full Name *</label><br>
+                    <input type="text" id="sender-name" name="senderName" placeholder="Your full name">
+                    <span id="err-name" class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="sender-email">Email Address *</label><br>
+                    <input type="text" id="sender-email" name="senderEmail" placeholder="name@example.com">
+                    <span id="err-email" class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="sender-subject">Subject *</label><br>
+                    <input type="text" id="sender-subject" name="senderSubject" placeholder="Internship inquiry or project question">
+                    <span id="err-subject" class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <span class="field-title">Topic</span><br>
+                    <label class="inline-option"><input type="radio" name="reason" value="Internship or Job" checked> Internship or Job</label>
+                    <label class="inline-option"><input type="radio" name="reason" value="Project Collaboration"> Project Collaboration</label>
+                    <label class="inline-option"><input type="radio" name="reason" value="General Note"> General Note</label>
+                </div>
+
+                <div class="form-group">
+                    <span class="field-title">Area of Interest</span><br>
+                    <label class="inline-option"><input type="checkbox" name="interest" value="Frontend"> Frontend</label>
+                    <label class="inline-option"><input type="checkbox" name="interest" value="QA Testing"> QA Testing</label>
+                    <label class="inline-option"><input type="checkbox" name="interest" value="Technical SEO"> Technical SEO</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="timeline">Expected Timeline</label><br>
+                    <select id="timeline" name="timeline">
+                        <option value="This week">This week</option>
+                        <option value="This month">This month</option>
+                        <option value="No rush">No rush</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="sender-message">Message *</label><br>
+                    <textarea id="sender-message" name="senderMessage" rows="4" placeholder="Write your message (at least 10 characters)"></textarea>
+                    <span id="err-message" class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-actions">
+                    <input type="submit" value="Validate Demo Form" class="btn btn-primary">
+                    <input type="reset" value="Reset" class="btn btn-secondary" onclick="controller.clearStatus()">
+                </div>
+
+                <p id="form-status" class="status-message" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer id="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Faris Ali Khan &bull; BS Computer Science, UMT Lahore</p>
+            <p class="footer-links">
+                <a href="case-studies.html">Case Studies</a> &bull;
+                <a href="assets/FarisShortCV.pdf" download="Faris_Ali_Khan_CV.pdf">Resume PDF</a> &bull;
+                <a href="https://linkedin.com/in/faris-ali-khan" target="_blank" rel="noopener noreferrer">LinkedIn</a> &bull;
+                <a href="https://github.com/Faris-ertiqah" target="_blank" rel="noopener noreferrer">GitHub</a> &bull;
+                <a href="#site-header">Back to top &uarr;</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
